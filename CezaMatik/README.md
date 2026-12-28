@@ -45,7 +45,7 @@ Kaynak Kodu Kaydet** ile bu arşivi alabilirsiniz. Lisans metinleri aynı menüd
 
 Web dağıtımında EXE bağlantısının yanına aynı derlemenin ücretsiz kaynak ZIP'ini
 ve [bileşen kaynaklarını](THIRD_PARTY.md) koyun. Örnek bağlantı başlığı
-**CezaMat'ik 1.3.5 kaynak kodu (ZIP)**. İlgili kaynaklara erişimi sürdürün.
+**CezaMat'ik 1.3.4 kaynak kodu (ZIP)**. İlgili kaynaklara erişimi sürdürün.
 
 ## Proje Yapısı
 
