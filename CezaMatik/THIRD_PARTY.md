@@ -1,4 +1,4 @@
-# CezaMat'ik 1.3.5 üçüncü taraf bildirimleri
+# CezaMat'ik 1.3.4 üçüncü taraf bildirimleri
 
 Bu liste Windows x64 için CezaMatik.spec ile oluşturulan derlemeyi kapsar.
 [Proje lisansı](LICENSE) GNU GPL v3'tür. EXE içindeki Yardım > Lisans >
