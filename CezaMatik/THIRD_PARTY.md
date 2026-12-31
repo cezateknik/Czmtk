@@ -1,9 +1,9 @@
 # CezaMat'ik 1.3.4 üçüncü taraf bildirimleri
 
 Bu liste Windows x64 için CezaMatik.spec ile oluşturulan derlemeyi kapsar.
-[Proje lisansı](LICENSE) GNU GPL v3'tür. EXE içindeki Yardım > Lisans >
-Üçüncü Taraf Bildirimleri bölümünde paketlerden alınan lisans ve telif metinleri yer alır.
-Aynı metinler kaynak ZIP'indeki NOTICES.txt dosyasındadır.
+[Proje lisansı](LICENSE) GNU GPL v3'tür. Uygulamanın Lisans ekranında
+PyQt5 / Qt ile ilgili lisans bilgileri ve kaynak bağlantıları yer alır.
+Üçüncü taraf bileşenlerine ilişkin bildirimler aşağıda sunulmuştur.
 
 ## Arayüz
 
@@ -36,6 +36,6 @@ CezaMat'ik için [GitHub'da yayımlanan kaynak arşivleri](https://github.com/ce
 - [PyQt5 5.15.9 (tar.gz)](https://github.com/cezateknik/Czmtk/releases/download/qt-pyqt5-5.15.2-kaynak/PyQt5-5.15.9.tar.gz)
 - [PyQt5-sip 12.13.0 (tar.gz)](https://github.com/cezateknik/Czmtk/releases/download/qt-pyqt5-5.15.2-kaynak/PyQt5_sip-12.13.0.tar.gz)
 
-Yardım > Lisans > Kaynak Kodu Kaydet ile uygulamanın bu derlemesine ait
-kaynakları ve derleme betiğini alabilirsiniz. Yukarıdaki bağlantılar bileşenlerin
-kaynak arşivleridir. [Proje deposu](https://github.com/cezateknik/Czmtk).
+Uygulamanın 1.3.4 sürümüne ait kaynak kodlarına ve derleme betiğine
+[1.3.4 kaynak kodu klasöründen](https://github.com/cezateknik/Czmtk/tree/main/CezaMatik) erişebilirsiniz.
+Yukarıdaki bağlantılar bileşenlerin kaynak arşivleridir.

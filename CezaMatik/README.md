@@ -39,13 +39,11 @@ $python = "$env:TEMP\cm135\Scripts\python.exe"
 & $python -m PyInstaller CezaMatik.spec
 ```
 
-Derleme, `dist` içinde tek başına çalışan `CezaMatik.exe` ve aynı derlemenin
-`CezaMatik-source.zip` arşivini üretir. EXE içinden de **Yardım > Lisans >
-Kaynak Kodu Kaydet** ile bu arşivi alabilirsiniz. Lisans metinleri aynı menüdedir.
+Derleme, `dist` içinde tek başına çalışan `CezaMatik.exe` dosyasını üretir.
+Bu sürümün kaynak kodları ve derleme betiği [1.3.4 kaynak kodu klasöründe](https://github.com/cezateknik/Czmtk/tree/main/CezaMatik) yer almaktadır.
 
-Web dağıtımında EXE bağlantısının yanına aynı derlemenin ücretsiz kaynak ZIP'ini
-ve [bileşen kaynaklarını](THIRD_PARTY.md) koyun. Örnek bağlantı başlığı
-**CezaMat'ik 1.3.4 kaynak kodu (ZIP)**. İlgili kaynaklara erişimi sürdürün.
+Web dağıtımında EXE bağlantısının yanında ilgili sürümün kaynak kodlarına ve
+[bileşen kaynaklarına](THIRD_PARTY.md) ücretsiz erişim sağlayın. İlgili kaynaklara erişimi sürdürün.
 
 ## Proje Yapısı
 
